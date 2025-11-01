@@ -1,0 +1,8 @@
+venv/
+JobCheck/__pycache__/
+JobCheck/analyzer/__pycache__/
+JobCheck/analyzer/migrations/__pycache__/
+.DS_Store
+JobCheck/db.sqlite3
+JobCheck/.env
+frontend/node_modules/
